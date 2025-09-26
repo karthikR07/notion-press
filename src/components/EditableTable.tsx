@@ -164,6 +164,6 @@ export default function EditableTable({ rows, originalRows, onChange, onFiltered
       </div>
     </div>
   );
-}
+};
 
 
